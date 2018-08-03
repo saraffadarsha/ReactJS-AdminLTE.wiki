@@ -6,9 +6,9 @@ ES6 conversion work under progress.
 
 to use:
 
->down this project.
->npm create-react-app dashboard
->copy components to your app.
->copy and replace public folder
+1. down this project.
+2. npm create-react-app dashboard
+3. copy components to your app.
+4. copy and replace public folder
 
 Demo dashboard layout is in src/pages/dashboardV1/js/dashboardv1.jsx 
