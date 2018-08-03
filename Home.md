@@ -6,7 +6,7 @@ ES6 conversion work under progress.
 
 to use:
 
-1. down this project.
+1. download this project.
 2. npm create-react-app dashboard
 3. copy components to your app.
 4. copy and replace public folder
