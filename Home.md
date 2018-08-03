@@ -11,4 +11,4 @@ to use:
 3. copy components to your app.
 4. copy and replace public folder
 
-Demo dashboard layout is in src/pages/dashboardV1/js/dashboardv1.jsx 
+Demo dashboard layout is in src/layout/dashboard/dashboard.jsx 
